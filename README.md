@@ -4,6 +4,8 @@ Gosto de desenvolver ferramentas que resolvem problemas do dia a dia. Por aqui, 
 
 ## Projetos em destaque
 
+- **[Spotify Folder Enhancer](https://github.com/gabrielhonji/spotify-folder-covers)** · Kotlin, Java e JavaScript<br>
+  Personaliza capas e fundos de pastas do Spotify no Android e no Windows, com backup ZIP entre os dois.
 - **[FadeClub](https://github.com/gabrielhonji/senai-fadeclub)** · JavaScript e React Native · Arquivado<br>
   Projeto de aplicativo para barbearias divulgarem serviços e clientes agendarem cortes.
 - **[CAEHUB](https://github.com/gabrielhonji/caehub)** · TypeScript<br>
